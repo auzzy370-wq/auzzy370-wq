@@ -16,11 +16,11 @@ I come from operations, quality assurance and security leadership, so I care abo
 
 ### [OpsPilot](https://github.com/auzzy370-wq/opspilot) — AI-assisted customer support & operations platform
 Multi-tenant support desk with role-based access, email/webhook ticket ingestion, AI ticket triage with a rules-engine fallback, SLA tracking via a Postgres-backed job queue, and a KPI dashboard. Next.js, TypeScript, PostgreSQL, Prisma, Docker, GitHub Actions.
-🔗 [Live demo (static)](https://auzzy370-wq.github.io/opspilot/)
+🔗 [Static demo](https://github.com/auzzy370-wq/opspilot/tree/main/demo) · [Architecture](https://github.com/auzzy370-wq/opspilot/blob/main/ARCHITECTURE.md)
 
 ### [Support Ops Pipeline](https://github.com/auzzy370-wq/support-ops-pipeline) — ETL + analytics
 Python pipeline that unifies ticket exports from three support tools into one schema, quarantines bad rows with data-quality checks, loads a DuckDB warehouse idempotently, and serves KPIs through a FastAPI analytics API and a static report.
-🔗 [Live report](https://auzzy370-wq.github.io/support-ops-pipeline/)
+🔗 [Static analytics report (docs/index.html)](https://github.com/auzzy370-wq/support-ops-pipeline/tree/main/docs)
 
 ### [AI Chat Service (Python)](https://github.com/auzzy370-wq/Ai)
 FastAPI chat API with streaming responses (Server-Sent Events), multi-turn history, a command-line client and Docker support, with GitHub Actions CI running lint and pytest.
